@@ -1,3 +1,0 @@
-Linux
-SAS
-Viya
